@@ -7,12 +7,12 @@ Welcome to the UpdateEra wiki!
 
 # **UpdateEra**의 기능
 
-1. [텍스트 치환 기능](func/text-replace)
-2. [코드 업데이트 기능](func/update-code)
+1. [텍스트 치환 기능](func-text-replace)
+2. [코드 업데이트 기능](func-update-code)
 
 # **UpdateEra** 사용 방법
 
 * [**UpdateEra** 기초 매뉴얼](how_to)
-* [**UpdateEra**의 설정 파일, **conf**](how_to/conf)
-* [**UpdateEra**의 사전 DB, **srs** & **simplesrs**](how_to/srs)
-* [기타 파일들](how_to/etc-files)
+* [**UpdateEra**의 설정 파일, **conf**](how_to-conf)
+* [**UpdateEra**의 사전 DB, **srs** & **simplesrs**](how_to-srs)
+* [기타 파일들](how_to-etc-files)
