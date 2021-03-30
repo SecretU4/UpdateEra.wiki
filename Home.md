@@ -12,7 +12,7 @@ Welcome to the UpdateEra wiki!
 
 # **UpdateEra** 사용 방법
 
-* [**UpdateEra** 기초 매뉴얼](How-to)
+* [**UpdateEra** 기초 매뉴얼](How_to)
 * [**UpdateEra**의 설정 파일, **conf**](How_to%3A-conf)
 * [**UpdateEra**의 사전 DB, **srs** & **simplesrs**](How_to%3A-srs)
 * [기타 파일들](How_to%3A-etc_files)
